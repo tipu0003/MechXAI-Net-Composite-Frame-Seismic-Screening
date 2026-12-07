@@ -28,7 +28,7 @@ not manuscript drafts or private reviewer communications.
 06_audit: package and computational environment audit and numerical checks.
 
 ## Run procedure
-1. Extract 02_models/five STAAD_Inputs_*.zip archives into the repository root.
+1. Extract all five 02_models/STAAD_Inputs_*.zip archives into the repository root.
 2. Check the installed STAAD executable path in 02_models/run_full_fe_solver.py.
 3. Run python 02_models/run_full_fe_solver.py --workers 10
 4. Run python 03_results/extract_fe_results.py

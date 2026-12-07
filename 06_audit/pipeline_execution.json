@@ -1,0 +1,133 @@
+{
+  "started": "2026-12-07 21:33:48",
+  "steps": {
+    "FE_output_extraction": {
+      "status": "PASS",
+      "started": "2026-12-07 21:47:01",
+      "returncode": 0,
+      "seconds": 54.8,
+      "finished": "2026-12-07 21:47:56"
+    },
+    "FE_dataset_and_group_safe_splits": {
+      "status": "PASS",
+      "started": "2026-12-07 21:47:56",
+      "returncode": 0,
+      "seconds": 1.8,
+      "finished": "2026-12-07 21:47:58"
+    },
+    "OOD_FE_solver": {
+      "status": "PASS",
+      "started": "2026-12-07 21:47:58",
+      "returncode": 0,
+      "seconds": 87.5,
+      "finished": "2026-12-07 21:49:25"
+    },
+    "OOD_FE_output_extraction": {
+      "status": "PASS",
+      "started": "2026-12-07 21:49:25",
+      "returncode": 0,
+      "seconds": 2.9,
+      "finished": "2026-12-07 21:49:28"
+    },
+    "Five_seed_CNN_Transformer": {
+      "status": "PASS",
+      "started": "2026-12-07 21:49:28",
+      "returncode": 0,
+      "seconds": 175.8,
+      "finished": "2026-12-07 21:52:24"
+    },
+    "Baseline_regressors": {
+      "status": "PASS",
+      "started": "2026-12-07 21:52:24",
+      "returncode": 0,
+      "seconds": 28.3,
+      "finished": "2026-12-07 21:52:52"
+    },
+    "Network_ablations": {
+      "status": "PASS",
+      "started": "2026-12-07 21:52:52",
+      "returncode": 0,
+      "seconds": 333.0,
+      "finished": "2026-12-07 21:58:25"
+    },
+    "Storey_soil_placement_holdouts": {
+      "status": "PASS",
+      "started": "2026-12-07 21:58:25",
+      "returncode": 0,
+      "seconds": 2908.9,
+      "finished": "2026-12-07 22:46:54"
+    },
+    "RC_reference_sensitivity": {
+      "status": "PASS",
+      "started": "2026-12-07 22:46:54",
+      "returncode": 0,
+      "seconds": 3.0,
+      "finished": "2026-12-07 22:46:57"
+    },
+    "Training_size_curves": {
+      "status": "PASS",
+      "started": "2026-12-07 22:46:57",
+      "returncode": 0,
+      "seconds": 317.4,
+      "finished": "2026-12-07 22:52:15"
+    },
+    "Conditional_coverage": {
+      "status": "PASS",
+      "started": "2026-12-07 22:52:15",
+      "returncode": 0,
+      "seconds": 4.4,
+      "finished": "2026-12-07 22:52:19"
+    },
+    "OOD_diagnostics": {
+      "status": "PASS",
+      "started": "2026-12-07 22:52:19",
+      "returncode": 0,
+      "seconds": 14.4,
+      "finished": "2026-12-07 22:52:33"
+    },
+    "Model_attributions": {
+      "status": "PASS",
+      "started": "2026-12-07 22:52:33",
+      "returncode": 0,
+      "seconds": 14.0,
+      "finished": "2026-12-07 22:52:47"
+    },
+    "Publication_figures_and_tables": {
+      "status": "PASS",
+      "started": "2026-12-07 22:52:47",
+      "returncode": 0,
+      "seconds": 6.5,
+      "finished": "2026-12-07 22:52:54"
+    },
+    "Manuscript_R2_from_numeric_results": {
+      "status": "PASS",
+      "started": "2026-12-07 22:52:54",
+      "returncode": 0,
+      "seconds": 0.7,
+      "finished": "2026-12-07 22:52:55"
+    },
+    "Detailed_reviewer_response": {
+      "status": "PASS",
+      "started": "2026-12-07 22:52:55",
+      "returncode": 0,
+      "seconds": 0.7,
+      "finished": "2026-12-07 22:52:55"
+    },
+    "Springer_source_compile": {
+      "status": "PASS",
+      "started": "2026-12-07 22:52:55",
+      "returncode": 0,
+      "seconds": 10.1,
+      "finished": "2026-12-07 22:53:05"
+    },
+    "Three_final_zip_packages": {
+      "status": "PASS",
+      "started": "2026-12-07 22:53:05",
+      "returncode": 0,
+      "seconds": 22.0,
+      "finished": "2026-12-07 22:53:27"
+    }
+  },
+  "current_stage": "COMPLETE",
+  "status": "COMPLETE_RESEARCH_AND_RELEASE"
+}
