@@ -1,0 +1,62 @@
+{
+  "model": "DualInputCNNTransformer",
+  "tensor": "13x14x30",
+  "seed_results": [
+    {
+      "seed": 42,
+      "variant": "full",
+      "epochs": 147,
+      "best_early_loss": 0.0006338187959045172,
+      "fit_seconds": 31.76
+    },
+    {
+      "seed": 123,
+      "variant": "full",
+      "epochs": 119,
+      "best_early_loss": 0.000696538423653692,
+      "fit_seconds": 18.44
+    },
+    {
+      "seed": 2026,
+      "variant": "full",
+      "epochs": 148,
+      "best_early_loss": 0.0006754851201549172,
+      "fit_seconds": 25.17
+    },
+    {
+      "seed": 3407,
+      "variant": "full",
+      "epochs": 149,
+      "best_early_loss": 0.0007116552442312241,
+      "fit_seconds": 37.98
+    },
+    {
+      "seed": 9999,
+      "variant": "full",
+      "epochs": 143,
+      "best_early_loss": 0.0007174533675424755,
+      "fit_seconds": 50.07
+    }
+  ],
+  "split_counts": {
+    "fit": 3159,
+    "early_stopping": 352,
+    "calibration": 752,
+    "test": 753,
+    "development": 3511
+  },
+  "training_scale_source": "FIT_ONLY",
+  "targets": [
+    "period_s",
+    "peak_drift_ratio",
+    "roof_displacement_mm",
+    "base_reaction_x_kn",
+    "cost_ratio",
+    "carbon_ratio",
+    "efficiency_index"
+  ],
+  "calibration_distinct_from_early_stopping": true,
+  "test_metric_mean_r2_structural": 0.9996566027402878,
+  "test_metric_mean_r2_derived": 0.9983275731404623,
+  "test_metric_mean_r2_all": 0.9990870186260769
+}

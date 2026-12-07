@@ -1,0 +1,46 @@
+{
+  "status": "DESIGN_SPLITS_ONLY_NO_FE_RESULTS",
+  "design_sha256": "ff24d21fe43a27027d931041f99377e92eb253250906f117bc126ba6b1e0b104",
+  "split_seed": 42,
+  "inner_seed": 123,
+  "repeated_training_seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    9999
+  ],
+  "n_planned": 5016,
+  "n_development": 3511,
+  "n_calibration": 752,
+  "n_test": 753,
+  "n_fit": 3159,
+  "n_early_stopping": 352,
+  "grouped_protocols": {
+    "storeys": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "soil": [
+      "SM",
+      "SS"
+    ],
+    "placement": [
+      "CC",
+      "EF",
+      "FF",
+      "FFP",
+      "LS",
+      "NONE"
+    ]
+  },
+  "challenge": {
+    "height": 14,
+    "n": 250,
+    "seed": 2026,
+    "source": "randomly selected 12-storey design descriptors changed to 14 storeys",
+    "status": "UNSIMULATED"
+  }
+}

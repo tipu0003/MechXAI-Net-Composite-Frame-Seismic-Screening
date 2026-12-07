@@ -1,0 +1,11 @@
+{
+  "seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    9999
+  ],
+  "max_epochs": 150,
+  "split_manifest": "C:\\Users\\rupes\\Documents\\MechXAI_R2_Rebuild_20261207\\03_results\\publication_dataset\\split_fit.csv"
+}

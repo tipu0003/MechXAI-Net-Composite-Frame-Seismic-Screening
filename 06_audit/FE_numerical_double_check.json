@@ -1,0 +1,25 @@
+{
+  "status": "ALL_NUMERICAL_QA_CHECKS_PASSED",
+  "cases": 5016,
+  "physical_elastic_configurations": 2520,
+  "paired_structural_grade_groups": 2496,
+  "duplicate_system_response_max_absolute_error": {
+    "period_s": 0.0,
+    "peak_drift_ratio": 0.0,
+    "roof_displacement_mm": 0.0,
+    "base_reaction_x_kn": 0.0,
+    "base_reaction_z_kn": 0.0,
+    "seismic_weight_kn": 0.0,
+    "concrete_volume_m3": 0.0,
+    "embodied_carbon_kgco2e": 0.0
+  },
+  "rc_matched_cost_carbon_and_efficiency_validated": true,
+  "empirical_period_source": {
+    "RC": 0.075,
+    "CES": 0.08,
+    "CFST": 0.08
+  },
+  "max_absolute_analytical_empirical_period_error_s": 4.64074556560945e-10,
+  "max_reaction_equilibrium_error_pct": 0.005287050265,
+  "all_rejected_runs": 0
+}

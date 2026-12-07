@@ -1,0 +1,13 @@
+{
+  "algorithm": "ExtraTreesRegressor (200 trees)",
+  "seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    9999
+  ],
+  "group_holdout": "11% composite physical design groups",
+  "rc_evaluation": "4-fold RC CV, pooled across 24 unique cases per seed",
+  "no_full_FE_reanalysis": "Uses independently verified FE output labels"
+}

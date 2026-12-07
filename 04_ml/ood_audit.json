@@ -1,0 +1,23 @@
+{
+  "status": "COMPLETED_NO_SAFETY_CLAIMS",
+  "case_n": 250,
+  "score_source": "Mahalanobis in 128-dimensional fused embedding",
+  "fit_only_covariance": true,
+  "confidence_interval": "Stratified physical-design-group bootstrap, 1500 resamples",
+  "seed": 2026,
+  "stats": {
+    "domain_flag": "Mahalanobis embedding distance",
+    "n_in_domain": 753,
+    "n_ood": 250,
+    "auroc": 0.9990225763612218,
+    "auroc_ci_low": 0.9970282947673547,
+    "auroc_ci_high": 1.0,
+    "auprc": 0.9953897124837784,
+    "auprc_ci_low": 0.9855993712452344,
+    "auprc_ci_high": 1.0,
+    "mean_error_ID": 0.018955306167690148,
+    "mean_error_OOD": 0.20843225204493224,
+    "mean_score_ID": 8.59067440032959,
+    "mean_score_OOD": 23.891834259033203
+  }
+}

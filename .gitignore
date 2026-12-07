@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.ANL
+*.dbs
+*.log
+Thumbs.db

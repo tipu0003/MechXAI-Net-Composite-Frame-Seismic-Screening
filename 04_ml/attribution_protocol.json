@@ -1,0 +1,6 @@
+{
+  "method": "gradient times input",
+  "sample": "100 independent test cases, seed=42",
+  "model": "Full MechXAI seed 42",
+  "limitation": "Descriptive sensitivity of fitted model, not a causal FE effect."
+}

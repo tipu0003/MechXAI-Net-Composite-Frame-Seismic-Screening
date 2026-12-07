@@ -1,0 +1,94 @@
+\begin{table}[htbp]
+\caption{Average predictive performance across withheld structural groups and repeated seeds.}
+\label{tab:r2_grouped}
+\begin{tabular}{lllrrrrrr}
+\toprule
+group\_dimension & held\_out\_group & target & r2\_mean & r2\_std & nrmse\_mean & nrmse\_std & nmae\_mean & nmae\_std \\
+\midrule
+placement & CC & base\_reaction\_x\_kn & 0.9992 & 0.0002461 & 0.02728 & 0.004369 & 0.02145 & 0.003401 \\
+placement & CC & carbon\_ratio & 0.9979 & 0.00041 & 0.03991 & 0.003982 & 0.03272 & 0.003557 \\
+placement & CC & cost\_ratio & 0.9986 & 0.0003904 & 0.03255 & 0.004251 & 0.02655 & 0.00394 \\
+placement & CC & efficiency\_index & 0.997 & 0.0004673 & 0.05048 & 0.003983 & 0.03985 & 0.003911 \\
+placement & CC & peak\_drift\_ratio & 0.9988 & 0.0005717 & 0.03435 & 0.007406 & 0.02774 & 0.008112 \\
+placement & CC & period\_s & 0.9989 & 0.0004402 & 0.03241 & 0.007022 & 0.0272 & 0.006674 \\
+placement & CC & roof\_displacement\_mm & 0.9992 & 0.0003936 & 0.02853 & 0.00651 & 0.02307 & 0.005836 \\
+placement & EF & base\_reaction\_x\_kn & 0.9992 & 0.0002361 & 0.02752 & 0.004242 & 0.02194 & 0.003506 \\
+placement & EF & carbon\_ratio & 0.9966 & 0.0009397 & 0.05047 & 0.006503 & 0.03992 & 0.004477 \\
+placement & EF & cost\_ratio & 0.997 & 0.001019 & 0.04692 & 0.007575 & 0.03667 & 0.004845 \\
+placement & EF & efficiency\_index & 0.9945 & 0.001357 & 0.06841 & 0.00825 & 0.05403 & 0.006164 \\
+placement & EF & peak\_drift\_ratio & 0.9989 & 0.0003779 & 0.03248 & 0.005728 & 0.02589 & 0.005013 \\
+placement & EF & period\_s & 0.9987 & 0.0007372 & 0.03547 & 0.009851 & 0.03008 & 0.009948 \\
+placement & EF & roof\_displacement\_mm & 0.9992 & 0.0001575 & 0.02889 & 0.002874 & 0.02317 & 0.002454 \\
+placement & FF & base\_reaction\_x\_kn & 0.9949 & 0.003038 & 0.06868 & 0.02097 & 0.05151 & 0.01691 \\
+placement & FF & carbon\_ratio & 0.9841 & 0.003937 & 0.179 & 0.02105 & 0.1266 & 0.01368 \\
+placement & FF & cost\_ratio & 0.9833 & 0.001711 & 0.1831 & 0.009583 & 0.1257 & 0.003949 \\
+placement & FF & efficiency\_index & 0.9881 & 0.003222 & 0.1243 & 0.01645 & 0.0997 & 0.01357 \\
+placement & FF & peak\_drift\_ratio & 0.995 & 0.001048 & 0.06884 & 0.007016 & 0.05248 & 0.003167 \\
+placement & FF & period\_s & 0.9959 & 0.002108 & 0.06205 & 0.01746 & 0.04889 & 0.01397 \\
+placement & FF & roof\_displacement\_mm & 0.9967 & 0.001709 & 0.05542 & 0.01422 & 0.04213 & 0.01219 \\
+placement & FFP & base\_reaction\_x\_kn & 0.999 & 0.0005004 & 0.03093 & 0.008327 & 0.02487 & 0.006768 \\
+placement & FFP & carbon\_ratio & 0.9935 & 0.002782 & 0.06873 & 0.01527 & 0.05491 & 0.01241 \\
+placement & FFP & cost\_ratio & 0.9941 & 0.002841 & 0.0651 & 0.01688 & 0.0516 & 0.01322 \\
+placement & FFP & efficiency\_index & 0.9919 & 0.002905 & 0.08185 & 0.01459 & 0.06371 & 0.01153 \\
+placement & FFP & peak\_drift\_ratio & 0.9986 & 0.0006401 & 0.03696 & 0.008511 & 0.03036 & 0.008189 \\
+placement & FFP & period\_s & 0.9985 & 0.0001913 & 0.03878 & 0.002453 & 0.03253 & 0.002683 \\
+placement & FFP & roof\_displacement\_mm & 0.9987 & 0.0005239 & 0.036 & 0.007497 & 0.03009 & 0.007346 \\
+placement & LS & base\_reaction\_x\_kn & 0.9986 & 0.0008144 & 0.03607 & 0.009853 & 0.02918 & 0.008557 \\
+placement & LS & carbon\_ratio & 0.9915 & 0.001893 & 0.07971 & 0.008733 & 0.06168 & 0.0068 \\
+placement & LS & cost\_ratio & 0.9919 & 0.001701 & 0.07767 & 0.008203 & 0.06048 & 0.007012 \\
+placement & LS & efficiency\_index & 0.9859 & 0.003411 & 0.1081 & 0.01327 & 0.08861 & 0.01323 \\
+placement & LS & peak\_drift\_ratio & 0.9941 & 0.001344 & 0.07638 & 0.009005 & 0.05824 & 0.005672 \\
+placement & LS & period\_s & 0.9978 & 0.0009107 & 0.04653 & 0.009358 & 0.03775 & 0.009364 \\
+placement & LS & roof\_displacement\_mm & 0.9978 & 0.0008682 & 0.04591 & 0.008949 & 0.03554 & 0.008895 \\
+placement & NONE & base\_reaction\_x\_kn & 0.7479 & 0.0353 & 0.5316 & 0.03816 & 0.5209 & 0.03769 \\
+placement & NONE & carbon\_ratio & NaN & NaN & 0.04124 & 0.006966 & 0.03524 & 0.006709 \\
+placement & NONE & cost\_ratio & NaN & NaN & 0.04605 & 0.01229 & 0.04096 & 0.0127 \\
+placement & NONE & efficiency\_index & -3.479e+12 & 2.727e+11 & 1.025 & 0.04028 & 1.02 & 0.04055 \\
+placement & NONE & peak\_drift\_ratio & 0.8682 & 0.01647 & 0.397 & 0.025 & 0.3808 & 0.01715 \\
+placement & NONE & period\_s & 0.9946 & 0.002918 & 0.07295 & 0.01983 & 0.06207 & 0.01973 \\
+placement & NONE & roof\_displacement\_mm & 0.9628 & 0.02239 & 0.2016 & 0.06521 & 0.1787 & 0.06263 \\
+soil & SM & base\_reaction\_x\_kn & -9.849 & 1.332 & 2.679 & 0.1662 & 2.673 & 0.1685 \\
+soil & SM & carbon\_ratio & 0.7989 & 0.2624 & 0.3753 & 0.2847 & 0.3473 & 0.2817 \\
+soil & SM & cost\_ratio & 0.8067 & 0.2553 & 0.3676 & 0.2797 & 0.34 & 0.2774 \\
+soil & SM & efficiency\_index & 0.7103 & 0.3434 & 0.4657 & 0.3121 & 0.411 & 0.2867 \\
+soil & SM & peak\_drift\_ratio & -0.6327 & 0.5094 & 1.031 & 0.1827 & 1.017 & 0.1788 \\
+soil & SM & period\_s & 0.9402 & 0.0437 & 0.2272 & 0.1033 & 0.212 & 0.1059 \\
+soil & SM & roof\_displacement\_mm & 0.8236 & 0.1005 & 0.3315 & 0.09822 & 0.2987 & 0.1072 \\
+soil & SS & base\_reaction\_x\_kn & -6.924 & 0.7669 & 3.456 & 0.1672 & 3.443 & 0.1702 \\
+soil & SS & carbon\_ratio & 0.7326 & 0.3941 & 0.4185 & 0.3506 & 0.3781 & 0.3461 \\
+soil & SS & cost\_ratio & 0.7473 & 0.3609 & 0.4101 & 0.3359 & 0.372 & 0.3326 \\
+soil & SS & efficiency\_index & 0.6181 & 0.5991 & 0.4815 & 0.4355 & 0.4346 & 0.4103 \\
+soil & SS & peak\_drift\_ratio & -1.84 & 0.8339 & 2.059 & 0.301 & 2.014 & 0.2841 \\
+soil & SS & period\_s & 0.9521 & 0.0723 & 0.1791 & 0.1422 & 0.1571 & 0.1341 \\
+soil & SS & roof\_displacement\_mm & 0.5032 & 0.25 & 0.8491 & 0.2011 & 0.7746 & 0.1989 \\
+storeys & 10 & base\_reaction\_x\_kn & 0.996 & 0.002093 & 0.05307 & 0.01295 & 0.04257 & 0.01181 \\
+storeys & 10 & carbon\_ratio & 0.9975 & 0.0005533 & 0.05047 & 0.005645 & 0.04008 & 0.00546 \\
+storeys & 10 & cost\_ratio & 0.998 & 0.0003142 & 0.04519 & 0.003416 & 0.03351 & 0.002617 \\
+storeys & 10 & efficiency\_index & 0.9946 & 0.001632 & 0.07367 & 0.01077 & 0.05459 & 0.007584 \\
+storeys & 10 & peak\_drift\_ratio & 0.9955 & 0.002311 & 0.05505 & 0.01302 & 0.04338 & 0.01273 \\
+storeys & 10 & period\_s & 0.641 & 0.138 & 0.1115 & 0.02207 & 0.1032 & 0.02315 \\
+storeys & 10 & roof\_displacement\_mm & 0.9337 & 0.02483 & 0.1033 & 0.02068 & 0.08991 & 0.02255 \\
+storeys & 12 & base\_reaction\_x\_kn & 0.9806 & 0.006027 & 0.136 & 0.02445 & 0.1257 & 0.0285 \\
+storeys & 12 & carbon\_ratio & 0.9898 & 0.00481 & 0.09913 & 0.02444 & 0.08648 & 0.02457 \\
+storeys & 12 & cost\_ratio & 0.9926 & 0.004388 & 0.08359 & 0.02556 & 0.07047 & 0.02359 \\
+storeys & 12 & efficiency\_index & 0.9825 & 0.009071 & 0.1286 & 0.03842 & 0.1157 & 0.04023 \\
+storeys & 12 & peak\_drift\_ratio & 0.9843 & 0.01144 & 0.1186 & 0.04933 & 0.1022 & 0.05247 \\
+storeys & 12 & period\_s & -1.219 & 0.3234 & 0.5145 & 0.0376 & 0.51 & 0.03758 \\
+storeys & 12 & roof\_displacement\_mm & 0.5954 & 0.06899 & 0.4977 & 0.04186 & 0.4823 & 0.04607 \\
+storeys & 6 & base\_reaction\_x\_kn & 0.8707 & 0.05651 & 0.2874 & 0.06681 & 0.2829 & 0.0691 \\
+storeys & 6 & carbon\_ratio & 0.9917 & 0.003536 & 0.08991 & 0.01973 & 0.07151 & 0.02075 \\
+storeys & 6 & cost\_ratio & 0.9918 & 0.008339 & 0.08401 & 0.03949 & 0.06709 & 0.04224 \\
+storeys & 6 & efficiency\_index & 0.9575 & 0.01305 & 0.2021 & 0.03319 & 0.1675 & 0.0257 \\
+storeys & 6 & peak\_drift\_ratio & 0.5986 & 0.09672 & 0.4756 & 0.05806 & 0.4679 & 0.05917 \\
+storeys & 6 & period\_s & -7.519 & 4.568 & 0.4654 & 0.1281 & 0.4625 & 0.1299 \\
+storeys & 6 & roof\_displacement\_mm & -1.096 & 0.9489 & 0.3783 & 0.08947 & 0.3688 & 0.0932 \\
+storeys & 8 & base\_reaction\_x\_kn & 0.9965 & 0.00188 & 0.04553 & 0.01237 & 0.03767 & 0.01189 \\
+storeys & 8 & carbon\_ratio & 0.9971 & 0.0005548 & 0.05396 & 0.004932 & 0.04069 & 0.00258 \\
+storeys & 8 & cost\_ratio & 0.9972 & 0.0008322 & 0.0524 & 0.007678 & 0.03994 & 0.004655 \\
+storeys & 8 & efficiency\_index & 0.9912 & 0.001289 & 0.09428 & 0.006948 & 0.07502 & 0.005491 \\
+storeys & 8 & peak\_drift\_ratio & 0.9937 & 0.002436 & 0.05905 & 0.0133 & 0.05108 & 0.01424 \\
+storeys & 8 & period\_s & 0.8937 & 0.05278 & 0.04746 & 0.01232 & 0.04062 & 0.01275 \\
+storeys & 8 & roof\_displacement\_mm & 0.9783 & 0.008916 & 0.0434 & 0.009276 & 0.03737 & 0.009319 \\
+\bottomrule
+\end{tabular}
+\end{table}

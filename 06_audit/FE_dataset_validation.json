@@ -1,0 +1,32 @@
+{
+  "status": "FE_GROUND_TRUTH_VALIDATED",
+  "n_total": 5016,
+  "n_modal": 5016,
+  "source_sha256": "980b7648f3a4311bf237cff0e070401efbd64dae60ef8792b7092acb9e41248b",
+  "n_rc": 24,
+  "system_counts": {
+    "RC": 24,
+    "CES": 2496,
+    "CFST": 2496
+  },
+  "n_unique_physical_groups": 2520,
+  "split_counts": {
+    "development": 3511,
+    "calibration": 752,
+    "test": 753,
+    "fit": 3159,
+    "early_stopping": 352
+  },
+  "cost_and_carbon_from_material_accounting": true,
+  "base_shear_period_source": "IS 1893:2016 empirical RC=0.075H^0.75; CES/CFST=0.080H^0.75; modal period not used",
+  "observed_max_reaction_mismatch_x_pct": 0.004916781607,
+  "observed_max_reaction_mismatch_z_pct": 0.005287050265,
+  "warning": "This is a NEW numerical study, not recovery of original model files or proof of original labels.",
+  "seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    9999
+  ]
+}

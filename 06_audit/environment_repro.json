@@ -1,0 +1,45 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "staad_pro": "CONNECT Edition V22 Update 9 / 22.09.00.115",
+  "staad_cli": "SProStaad.exe STAAD <input.std> /h",
+  "ansys_installed": "2024 R1; not used as numerical label source",
+  "gpu": {
+    "name": "NVIDIA RTX A1000",
+    "compute_capability": [
+      8,
+      6
+    ],
+    "total_memory_mib": 8188,
+    "torch_cuda": "12.8"
+  },
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.11.0+cu128",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "shap": "0.54.1",
+    "psutil": "7.2.2",
+    "pywin32": "312",
+    "pymupdf": "2.1"
+  },
+  "training_seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    9999
+  ],
+  "training_batch_size": 512,
+  "modal_eigenmodes_requested": 12,
+  "modal_and_static_solver": "STAAD.Pro CONNECT 22.09.00.115",
+  "base_shear_period_coefficients": {
+    "RC": 0.075,
+    "CES": 0.08,
+    "CFST": 0.08
+  }
+}

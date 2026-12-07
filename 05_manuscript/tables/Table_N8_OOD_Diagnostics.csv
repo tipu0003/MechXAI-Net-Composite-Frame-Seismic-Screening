@@ -1,0 +1,2 @@
+domain_flag,n_in_domain,n_ood,auroc,auroc_ci_low,auroc_ci_high,auprc,auprc_ci_low,auprc_ci_high,mean_error_ID,mean_error_OOD,mean_score_ID,mean_score_OOD
+Mahalanobis embedding distance,753,250,0.9990225763612218,0.9970282947673547,1.0,0.9953897124837784,0.9855993712452344,1.0,0.018955306167690148,0.20843225204493224,8.59067440032959,23.891834259033203

@@ -1,0 +1,86 @@
+[
+  {
+    "seed": 42,
+    "variant": "full",
+    "epochs": 114,
+    "best_early_loss": 0.0009527750080451369,
+    "fit_seconds": 27.06
+  },
+  {
+    "seed": 123,
+    "variant": "full",
+    "epochs": 102,
+    "best_early_loss": 0.0008628668147139251,
+    "fit_seconds": 24.85
+  },
+  {
+    "seed": 2026,
+    "variant": "full",
+    "epochs": 85,
+    "best_early_loss": 0.001048827893100679,
+    "fit_seconds": 34.14
+  },
+  {
+    "seed": 42,
+    "variant": "tabular",
+    "epochs": 119,
+    "best_early_loss": 0.0014885123819112778,
+    "fit_seconds": 3.6
+  },
+  {
+    "seed": 123,
+    "variant": "tabular",
+    "epochs": 119,
+    "best_early_loss": 0.0015079788863658905,
+    "fit_seconds": 3.94
+  },
+  {
+    "seed": 2026,
+    "variant": "tabular",
+    "epochs": 120,
+    "best_early_loss": 0.0014678338775411248,
+    "fit_seconds": 3.76
+  },
+  {
+    "seed": 42,
+    "variant": "tensor_only",
+    "epochs": 119,
+    "best_early_loss": 0.0019222822738811374,
+    "fit_seconds": 39.85
+  },
+  {
+    "seed": 123,
+    "variant": "tensor_only",
+    "epochs": 104,
+    "best_early_loss": 0.0020558983087539673,
+    "fit_seconds": 51.24
+  },
+  {
+    "seed": 2026,
+    "variant": "tensor_only",
+    "epochs": 73,
+    "best_early_loss": 0.002376011572778225,
+    "fit_seconds": 38.27
+  },
+  {
+    "seed": 42,
+    "variant": "conv_only",
+    "epochs": 120,
+    "best_early_loss": 0.0012908015633001924,
+    "fit_seconds": 31.47
+  },
+  {
+    "seed": 123,
+    "variant": "conv_only",
+    "epochs": 116,
+    "best_early_loss": 0.0012262408854439855,
+    "fit_seconds": 33.23
+  },
+  {
+    "seed": 2026,
+    "variant": "conv_only",
+    "epochs": 118,
+    "best_early_loss": 0.0012563185300678015,
+    "fit_seconds": 32.09
+  }
+]
