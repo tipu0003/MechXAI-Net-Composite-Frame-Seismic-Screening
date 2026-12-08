@@ -25,30 +25,6 @@ def box(ax,x,y,w,h,title,subtitle,color="#EDF5F7"):
 def arrow(ax,x1,y1,x2,y2):
     ax.add_patch(FancyArrowPatch((x1,y1),(x2,y2),arrowstyle="-|>",mutation_scale=13,
                  lw=1.35,color="#517481"))
-fig,ax=plt.subplots(figsize=(13,4.7))
-ax.set(xlim=(0,13.2),ylim=(0,4.6));ax.axis("off")
-box(ax,.15,2.65,2.5,1.2,"Structural design grid",
-    "5,016 regular RC/CES/CFST layouts")
-box(ax,3.15,2.65,2.5,1.2,"STAAD.Pro finite elements",
-    "Modal + two lateral static cases")
-box(ax,6.15,2.65,2.5,1.2,"Verified FE outputs",
-    "Period, drift, roof and shear")
-box(ax,9.15,2.65,3.25,1.2,"Case-level response dataset",
-    "Matched cost, carbon and efficiency")
-box(ax,1.15,.65,3.1,1.1,"Mechanism-aware tensor",
-    "13 channels x 14 floors x 30 columns")
-box(ax,4.85,.65,3.1,1.1,"CNN--Transformer--tabular",
-    "Seven-target ensemble, five seeds")
-box(ax,8.55,.65,3.6,1.1,"Independent validation",
-    "Grouped hold-outs, 90% intervals, OOD")
-for i in range(3): arrow(ax,2.67+3*i,3.25,3.11+3*i,3.25)
-arrow(ax,10.75,2.65,10.75,2.06);arrow(ax,10.75,2.06,2.70,2.06)
-arrow(ax,2.70,2.06,2.70,1.79)
-arrow(ax,4.3,1.2,4.82,1.2);arrow(ax,8.0,1.2,8.52,1.2)
-ax.text(6.4,.15,"All results originate from archived solver inputs, parsed outputs and disjoint case identifiers.",
-        ha="center",fontsize=7.5,color="#536C77")
-save(fig,"FigR2_00_Overall_Methodology")
-
 def build_model(storeys=6,system="CFST",placement="LS",replacement=50):
     comps=fe.placement_mask(storeys,placement,replacement)
     col_segments=[];col_colors=[]; beam_segments=[]
@@ -90,23 +66,16 @@ for ax,(label,placement) in zip(axs.ravel(),[("FFP","FFP"),("LS","LS"),("EF","EF
     ax.set_xticks([0,5,11,17,23,29],[1,6,12,18,24,30])
 fig.suptitle("Composite-column placement masks used in the parametric design")
 save(fig,"FigR2_02_Placement_Masks")
-fig,ax=plt.subplots(figsize=(12.4,4.5));ax.set(xlim=(0,12.2),ylim=(0,4.2));ax.axis("off")
-box(ax,.25,2.45,2.7,1.05,"13-channel structural map",
-        "14 floor positions x 30 columns")
-box(ax,3.55,2.45,2.3,1.05,"Convolution blocks",
-        "13 to 24 to 40 maps; 3x3")
-box(ax,6.45,2.45,2.4,1.05,"Storey attention",
-        "64-wide, 2 layers, 4 heads")
-box(ax,.25,.65,2.7,1.05,"Tabular input",
-        "Scaled design and quantities")
-box(ax,3.55,.65,2.3,1.05,"Tabular encoder",
-        "128 to 64 units")
-box(ax,9.45,1.45,2.5,1.05,"Fusion and outputs",
-        "128 to 64 to 7 responses")
-arrow(ax,2.98,2.97,3.52,2.97);arrow(ax,5.90,2.97,6.42,2.97)
-arrow(ax,2.98,1.17,3.52,1.17)
-arrow(ax,8.90,2.97,9.47,2.01);arrow(ax,5.90,1.17,9.45,1.88)
-ax.text(10.72,.5,"Five independent initializations; separate calibration",
-        ha="center",fontsize=7.6)
-save(fig,"FigR2_03_Architecture")
+
+# Original vector methodology and architecture drawings.
+import shutil
+concept_source=ROOT/"05_manuscript"/"conceptual_figures"/"source"
+sys.path.insert(0,str(concept_source))
+from draw_workflow import draw as draw_overall_workflow
+from draw_architecture import main as draw_network_architecture
+draw_overall_workflow()
+draw_network_architecture()
+for stem in ("FigR2_00_Overall_Methodology","FigR2_03_Architecture"):
+    for ext in (".pdf",".svg"):
+        shutil.copy2(concept_source.parent/"output"/(stem+ext),OUT/(stem+ext))
 print("VECTOR_METHOD_FIGURES",len(list(OUT.glob("FigR2_0*.pdf"))))

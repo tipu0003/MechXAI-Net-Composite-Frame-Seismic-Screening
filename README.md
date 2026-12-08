@@ -53,3 +53,10 @@ committed. The separate Zenodo evidence ZIP contains selected example reports.
 
 Public code and data location:
 https://github.com/tipu0003/MechXAI-Net-Composite-Frame-Seismic-Screening
+
+
+## Conceptual figures
+The methodology and network diagrams use original editable vector artwork.
+Their drawing scripts are in 05_manuscript/conceptual_figures/source.
+Run python 05_manuscript/make_method_figures.py from the repository root to regenerate the methodology, geometry, placement masks and architecture figures.
+Feature-grid fills and sampled neuron symbols are schematic. The diagrams show the implemented tensor mapping, pooling, positional embedding, masked Transformer, tabular branch and regression head.
